@@ -1,0 +1,14 @@
+/**
+ * Admin Styles
+ */
+
+.elementor-control-nested-repeater {
+    margin: 10px 0;
+}
+
+.elementor-control-nested-repeater-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}

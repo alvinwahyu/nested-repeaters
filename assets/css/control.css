@@ -1,0 +1,90 @@
+/**
+ * Nested Repeater Control Styles
+ */
+
+.elementor-nested-repeater-container {
+    margin-top: 10px;
+}
+
+.elementor-nested-repeater-items {
+    background: #f8f8f8;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    margin-bottom: 15px;
+}
+
+.elementor-nested-repeater-item {
+    background: white;
+    border-bottom: 1px solid #ddd;
+    padding: 12px;
+    position: relative;
+    transition: background-color 0.2s ease;
+}
+
+.elementor-nested-repeater-item:last-child {
+    border-bottom: none;
+}
+
+.elementor-nested-repeater-item:hover {
+    background-color: #f9f9f9;
+}
+
+.elementor-nested-repeater-item-title {
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+    padding-right: 100px;
+    word-break: break-word;
+}
+
+.elementor-nested-repeater-item-controls {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    display: flex;
+    gap: 5px;
+}
+
+.elementor-nested-repeater-item-controls button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    color: #999;
+    transition: color 0.2s ease;
+}
+
+.elementor-nested-repeater-item-controls button:hover {
+    color: #333;
+}
+
+.elementor-add-nested-item {
+    width: 100%;
+    padding: 10px 15px;
+    background-color: #0073aa;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background-color 0.2s ease;
+}
+
+.elementor-add-nested-item:hover {
+    background-color: #005a87;
+}
+
+.elementor-nested-repeater-fields {
+    display: none;
+    padding: 15px;
+    background: #f0f0f0;
+    border-top: 1px solid #ddd;
+}
+
+.elementor-nested-repeater-item.open .elementor-nested-repeater-fields {
+    display: block;
+}
+
+.elementor-nested-repeater-item.open {
+    background-color: #fafafa;
+}
